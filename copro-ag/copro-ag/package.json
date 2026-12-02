@@ -1,0 +1,8 @@
+{
+  "name": "copro-ag",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "hardhat test" },
+  "dependencies": { "@openzeppelin/contracts": "5.4.0" },
+  "devDependencies": { "hardhat": "^2.26.0", "solc": "0.8.30", "ethers": "^6.13.0", "@nomicfoundation/hardhat-ethers": "^3.0.8" }
+}
